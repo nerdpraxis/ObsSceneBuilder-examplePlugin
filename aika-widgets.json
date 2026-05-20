@@ -1,0 +1,50 @@
+{
+  "widgets": [
+    {
+      "id": "demo_hello",
+      "name": "Demo Hello Banner",
+      "w": 420,
+      "h": 120,
+      "cat": "Example",
+      "mountId": "demo_hello",
+      "bundle": "dist/demo_hello.js",
+      "cfg": [
+        {
+          "key": "title",
+          "label": "Title",
+          "type": "text",
+          "defaultValue": "Hello from your plugin repo!"
+        },
+        {
+          "key": "c1",
+          "label": "Accent",
+          "type": "color",
+          "defaultValue": "#00f0ff"
+        },
+        {
+          "key": "bg",
+          "label": "Background",
+          "type": "color",
+          "defaultValue": "#0a0a12"
+        }
+      ]
+    },
+    {
+      "id": "demo_clock",
+      "name": "Demo Live Clock",
+      "w": 280,
+      "h": 72,
+      "cat": "Example",
+      "mountId": "demo_clock",
+      "bundle": "dist/demo_clock.js",
+      "cfg": [
+        {
+          "key": "tc1",
+          "label": "Text color",
+          "type": "color",
+          "defaultValue": "#e8e8ff"
+        }
+      ]
+    }
+  ]
+}
